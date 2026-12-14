@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "url": "https://zmgqtzmnifopsmbeitzs.supabase.co/storage/v1/object/public/updates/1-agarmasr-1.0.28.apk",
-  "notes": "قراءة محمد الكاملة لجداول ديسمبر (159 صف قاهرة) + فلاتر الوسيلة في حاسبة من/إلى"
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "url": "https://zmgqtzmnifopsmbeitzs.supabase.co/storage/v1/object/public/updates/1-agarmasr-1.0.29.apk",
+  "notes": "استيراد كل جداول محمد: 165 صف أقاليم + 332 خط سرفيس داخلي، حاسبة تفهم محافظة/موقف/منطقة مع فلتر الوسيلة، وتصليح تباين الألوان"
 }
