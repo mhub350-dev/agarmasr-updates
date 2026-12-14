@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "url": "https://zmgqtzmnifopsmbeitzs.supabase.co/storage/v1/object/public/updates/1-agarmasr-1.0.29.apk",
-  "notes": "استيراد كل جداول محمد: 165 صف أقاليم + 332 خط سرفيس داخلي، حاسبة تفهم محافظة/موقف/منطقة مع فلتر الوسيلة، وتصليح تباين الألوان"
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "url": "https://zmgqtzmnifopsmbeitzs.supabase.co/storage/v1/object/public/updates/1-agarmasr-1.0.30.apk",
+  "notes": "بحث بالصوت: مايك في حاسبة من/إلى (SpeechRecognizer على الجهاز، ar-EG) + إذن RECORD_AUDIO"
 }
